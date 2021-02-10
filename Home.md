@@ -2,7 +2,7 @@
 
 
  - name: Create an issue
-  \# You may pin to the exact commit or the version.
+  \# You may pin to the exact commit or the version.<br/>
   \# uses: JasonEtco/create-an-issue@e6b4b190af80961b6462c725454e7828d0247a68
   uses: JasonEtco/create-an-issue@v2.4.0
   with:
