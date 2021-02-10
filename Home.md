@@ -12,3 +12,8 @@
     milestone: # optional<br/>
     \# The name of the file to use as the issue template<br/>
     filename: # optional, default is .github/ISSUE_TEMPLATE.md<br/>
+
+
+<br/>
+
+# Also one at https://github.community/t/create-an-issue-case-the-workflow-fails/17247
